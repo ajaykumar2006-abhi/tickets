@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Movie Ticket Booking</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:linear-gradient(135deg,#141e30,#243b55);
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#111;
+padding:15px 40px;
+}
+
+nav h2{
+color:#ff4b2b;
+margin:0;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+margin:0;
+padding:0;
+}
+
+nav ul li{
+cursor:pointer;
+}
+
+nav ul li:hover{
+color:#ff4b2b;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:20px;
+font-size:26px;
+font-weight:bold;
+}
+
+/* MOVIES */
+
+.movies{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+padding:20px;
+}
+
+.movie-card{
+background:white;
+color:black;
+width:230px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 6px 15px rgba(0,0,0,0.3);
+text-align:center;
+}
+
+.movie-card img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.movie-card h3{
+margin:10px 0;
+}
+
+/* BOOK SECTION */
+
+.book-section{
+padding:10px;
+border-top:1px solid #ddd;
+}
+
+.book-section select,
+.book-section input{
+width:100%;
+padding:8px;
+margin:5px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:10px;
+border:none;
+background:#ff4b2b;
+color:white;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#e63e1f;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:15px;
+background:#111;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>🎬 MovieBook</h2>
+<ul>
+<li>Home</li>
+<li>Movies</li>
+<li>Theatres</li>
+<li>Offers</li>
+<li>Contact</li>
+</ul>
+</nav>
+
+<header>Book Your Favourite Movie</header>
+
+<div class="movies">
+
+<div class="movie-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg">
+<h3>RRR</h3>
+
+<div class="book-section">
+<select>
+<option>Select Time</option>
+<option>10:00 AM</option>
+<option>1:00 PM</option>
+<option>4:00 PM</option>
+<option>8:00 PM</option>
+</select>
+
+<input type="date">
+
+<select>
+<option>Tickets</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+</select>
+
+<button>Book Now</button>
+</div>
+
+</div>
+
+<div class="movie-card">
+<img src="pushpa.jpg">
+<h3>Pushpa</h3>
+
+<div class="book-section">
+<select>
+<option>Select Time</option>
+<option>10:00 AM</option>
+<option>1:00 PM</option>
+<option>4:00 PM</option>
+<option>8:00 PM</option>
+</select>
+
+<input type="date">
+
+<select>
+<option>Tickets</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+</select>
+
+<button>Book Now</button>
+</div>
+
+</div>
+
+<div class="movie-card">
+<img src="salaar.jpg">
+<h3>Salaar</h3>
+
+<div class="book-section">
+<select>
+<option>Select Time</option>
+<option>10:00 AM</option>
+<option>1:00 PM</option>
+<option>4:00 PM</option>
+<option>8:00 PM</option>
+</select>
+
+<input type="date">
+
+<select>
+<option>Tickets</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+</select>
+
+<button>Book Now</button>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 MovieBook | Enjoy Your Movie 🍿
+</footer>
+
+</body>
+</html>
